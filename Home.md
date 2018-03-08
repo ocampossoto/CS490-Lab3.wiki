@@ -39,7 +39,7 @@ $scope.videolist.push(temp);`
 In the code, I have a temporary variable to create an outline for the data I need. Then it goes through and checks if we have the video id for the video URL, thumbnail URL, channel id, channel name, channel URL, video title, and description. Followed by replacing the values for the appropriate keys. 
 Finally, the web page then displays the data with the title as a link at the top followed by the thumbnail to the left, the channel name + link to channel and the description to the right. 
 The webpage then looks like this.:
-![](https://raw.githubusercontent.com/ocampossoto/CS490-Lab3/master/ScreenShots/Twitter_friends.PNG)
+![](https://raw.githubusercontent.com/ocampossoto/CS490-Lab3/master/ScreenShots/Youtube_Search.PNG)
 
 The last feature I added was the ability to look for a certain number of videos from the second search box. 
 
