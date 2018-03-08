@@ -6,7 +6,8 @@
 
 ## Task1 : Using YouTube API to search videos.
 For this application I got inspiration from the in-class programming assignment 5, Restaurants for U. Since it has similar functionality I used a similar set up for the AngularJS and html page. 
-First, I had to do some research on how to use the YouTube Data API. I then came across the google APIs Explore which gave you the http get URL where you can add your own search data. All I had to do then was use the URL: https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=20&q=search&key={API KEY, to get the data from the API. But first I had to go get an API key through the Google API’s and Services. Once I did this all I had to do is retrieve the data through angular JS. 
+First, I had to do some research on how to use the YouTube Data API. I then came across the google APIs Explore which gave you the http get URL where you can add your own search data. All I had to do then was use the URL: https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=20&q=search&key={API KEY}, 
+to get the data from the API. But first I had to go get an API key through the Google API’s and Services. Once I did this all I had to do is retrieve the data through angular JS. 
 Once I retrieved the data I needed to organize it so that the application displayed each one appropriately. I mainly focused on the video results title, video URL, thumbnails, channel id & name, and the description.  Therefore, I created a list for the videos that would then be displayed on the webpage. 
 To do this I used this code: 
 
